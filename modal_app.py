@@ -56,24 +56,40 @@ def configuration_name(configuration):
 
 
 def task_limits(limited):
+    return "fast" if limited is None else limited
+
+
+@app.function(image=image, volumes=volumes, cpu=8, memory=32768, timeout=1800)
+def prepare_benchmarks():
+    import torch
+    from transformers import AutoTokenizer
+
+    from excise.benchmarks import prepare
     from excise.evaluation import TASK_LIMITS
 
-    return TASK_LIMITS if limited is None else limited
+    prepared = prepare(AutoTokenizer.from_pretrained(MODEL_ID), TASK_LIMITS)
+    torch.save(prepared, RESULTS / "benchmarks.pt")
+    results_volume.commit()
+    return {task: len(entries) for task, entries in prepared.items()}
 
 
 def benchmark(model, tokenizer, limits):
     import torch
 
+    from excise.benchmarks import evaluate_fast
     from excise.evaluation import evaluate
 
     started = time.time()
+    fast = limits == "fast"
     scores = evaluate(
         model,
         tokenizer,
         torch.load(CACHE / "data" / "evaluation.pt"),
         torch.load(CACHE / "data" / "choice_benchmark.pt"),
-        limits,
+        {} if fast else limits,
     )
+    if fast:
+        scores |= evaluate_fast(model, tokenizer, torch.load(RESULTS / "benchmarks.pt"))
     print(f"evaluated in {time.time() - started:.0f}s")
     return scores
 
@@ -228,3 +244,8 @@ def evaluate_saved(names: str):
     for name, scores in evaluate_selection.starmap([(name, None) for name in names.split(",")]):
         print(f"\n{name}")
         report(baseline, scores)
+
+
+@app.local_entrypoint()
+def baseline():
+    print(json.dumps(evaluate_baseline.remote(None), indent=2))
