@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>RAZOR scores experts one by one, EXCISE removes them one at a time</title>
+  <rect x="0" y="0" width="1000" height="400" rx="18" fill="#f8fafc" stroke="none" stroke-width="0"/>
+  <text x="30" y="50" font-size="18" fill="#7c3aed" text-anchor="start" font-weight="700">RAZOR: score each alone, remove the 2 lowest</text>
+  <text x="530" y="50" font-size="18" fill="#2563eb" text-anchor="start" font-weight="700">EXCISE: remove one, then score again</text>
+  <text x="30" y="88" font-size="14" fill="#64748b" text-anchor="start" font-weight="400">damage if removed</text>
+  <text x="30" y="132" font-size="19" fill="#dc2626" text-anchor="start" font-weight="700">A</text>
+  <rect x="60" y="116" width="300" height="22" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="60" y="116" width="30" height="22" rx="4" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <text x="30" y="178" font-size="19" fill="#dc2626" text-anchor="start" font-weight="700">B</text>
+  <rect x="60" y="162" width="300" height="22" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="60" y="162" width="30" height="22" rx="4" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <text x="30" y="224" font-size="19" fill="#2563eb" text-anchor="start" font-weight="700">C</text>
+  <rect x="60" y="208" width="300" height="22" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="60" y="208" width="180" height="22" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="30" y="270" font-size="19" fill="#2563eb" text-anchor="start" font-weight="700">D</text>
+  <rect x="60" y="254" width="300" height="22" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="60" y="254" width="90" height="22" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <line x1="500" y1="40" x2="500" y2="380" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="530" y="88" font-size="15" fill="#64748b" text-anchor="start" font-weight="700">step 1</text>
+  <text x="530" y="132" font-size="19" fill="#dc2626" text-anchor="start" font-weight="700">A</text>
+  <rect x="560" y="116" width="150" height="22" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="560" y="116" width="15" height="22" rx="4" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <text x="530" y="178" font-size="19" fill="#2563eb" text-anchor="start" font-weight="700">B</text>
+  <rect x="560" y="162" width="150" height="22" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="560" y="162" width="15" height="22" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="530" y="224" font-size="19" fill="#2563eb" text-anchor="start" font-weight="700">C</text>
+  <rect x="560" y="208" width="150" height="22" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="560" y="208" width="90" height="22" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="530" y="270" font-size="19" fill="#2563eb" text-anchor="start" font-weight="700">D</text>
+  <rect x="560" y="254" width="150" height="22" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="560" y="254" width="45" height="22" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="770" y="88" font-size="15" fill="#64748b" text-anchor="start" font-weight="700">step 2</text>
+  <text x="770" y="132" font-size="19" fill="#94a3b8" text-anchor="start" font-weight="700">A</text>
+  <text x="800" y="132" font-size="15" fill="#94a3b8" text-anchor="start" font-weight="400">gone</text>
+  <text x="770" y="178" font-size="19" fill="#2563eb" text-anchor="start" font-weight="700">B</text>
+  <rect x="800" y="162" width="150" height="22" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="800" y="162" width="105" height="22" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="770" y="224" font-size="19" fill="#2563eb" text-anchor="start" font-weight="700">C</text>
+  <rect x="800" y="208" width="150" height="22" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="800" y="208" width="90" height="22" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="770" y="270" font-size="19" fill="#dc2626" text-anchor="start" font-weight="700">D</text>
+  <rect x="800" y="254" width="150" height="22" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="800" y="254" width="45" height="22" rx="4" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <line x1="722" y1="200" x2="749" y2="200" stroke="#64748b" stroke-width="3"/>
+  <path d="M 747 192 L 760 200 L 747 208 Z" fill="#64748b"/>
+  <text x="30" y="340" font-size="16" fill="#64748b" text-anchor="start" font-weight="400">A and B are twins: each alone looks replaceable,</text>
+  <text x="30" y="364" font-size="16" fill="#64748b" text-anchor="start" font-weight="400">so both go and their work is lost</text>
+  <text x="530" y="340" font-size="16" fill="#64748b" text-anchor="start" font-weight="400">without A, B has no twin and becomes important,</text>
+  <text x="530" y="364" font-size="16" fill="#64748b" text-anchor="start" font-weight="400">so D is removed instead</text>
+</svg>

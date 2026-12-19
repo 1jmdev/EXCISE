@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 405" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>α určuje, jak moc chráníme zřídka používané experty</title>
+  <rect x="0" y="0" width="1000" height="405" rx="18" fill="#f8fafc" stroke="none" stroke-width="0"/>
+  <text x="30" y="70" font-size="19" fill="#1e293b" text-anchor="start" font-weight="700">častý expert</text>
+  <text x="30" y="94" font-size="15" fill="#64748b" text-anchor="start" font-weight="400">40 tokenů, každý malá škoda</text>
+  <circle cx="36" cy="150" r="6" fill="#94a3b8"/>
+  <rect x="31" y="132" width="10" height="6" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <circle cx="55" cy="150" r="6" fill="#94a3b8"/>
+  <rect x="50" y="132" width="10" height="6" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <circle cx="74" cy="150" r="6" fill="#94a3b8"/>
+  <rect x="69" y="132" width="10" height="6" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <circle cx="93" cy="150" r="6" fill="#94a3b8"/>
+  <rect x="88" y="132" width="10" height="6" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <circle cx="112" cy="150" r="6" fill="#94a3b8"/>
+  <rect x="107" y="132" width="10" height="6" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <circle cx="131" cy="150" r="6" fill="#94a3b8"/>
+  <rect x="126" y="132" width="10" height="6" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <circle cx="150" cy="150" r="6" fill="#94a3b8"/>
+  <rect x="145" y="132" width="10" height="6" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <circle cx="169" cy="150" r="6" fill="#94a3b8"/>
+  <rect x="164" y="132" width="10" height="6" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <circle cx="188" cy="150" r="6" fill="#94a3b8"/>
+  <rect x="183" y="132" width="10" height="6" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <circle cx="207" cy="150" r="6" fill="#94a3b8"/>
+  <rect x="202" y="132" width="10" height="6" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <circle cx="226" cy="150" r="6" fill="#94a3b8"/>
+  <rect x="221" y="132" width="10" height="6" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <circle cx="245" cy="150" r="6" fill="#94a3b8"/>
+  <rect x="240" y="132" width="10" height="6" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <circle cx="264" cy="150" r="6" fill="#94a3b8"/>
+  <rect x="259" y="132" width="10" height="6" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <circle cx="283" cy="150" r="6" fill="#94a3b8"/>
+  <rect x="278" y="132" width="10" height="6" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <circle cx="302" cy="150" r="6" fill="#94a3b8"/>
+  <rect x="297" y="132" width="10" height="6" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <circle cx="321" cy="150" r="6" fill="#94a3b8"/>
+  <rect x="316" y="132" width="10" height="6" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <circle cx="340" cy="150" r="6" fill="#94a3b8"/>
+  <rect x="335" y="132" width="10" height="6" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <circle cx="359" cy="150" r="6" fill="#94a3b8"/>
+  <rect x="354" y="132" width="10" height="6" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <circle cx="378" cy="150" r="6" fill="#94a3b8"/>
+  <rect x="373" y="132" width="10" height="6" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <circle cx="397" cy="150" r="6" fill="#94a3b8"/>
+  <rect x="392" y="132" width="10" height="6" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <text x="30" y="200" font-size="19" fill="#1e293b" text-anchor="start" font-weight="700">vzácný expert</text>
+  <text x="30" y="224" font-size="15" fill="#64748b" text-anchor="start" font-weight="400">4 tokeny, každý velká škoda</text>
+  <circle cx="36" cy="280" r="6" fill="#94a3b8"/>
+  <rect x="31" y="234" width="10" height="34" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <circle cx="131" cy="280" r="6" fill="#94a3b8"/>
+  <rect x="126" y="234" width="10" height="34" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <circle cx="226" cy="280" r="6" fill="#94a3b8"/>
+  <rect x="221" y="234" width="10" height="34" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <circle cx="321" cy="280" r="6" fill="#94a3b8"/>
+  <rect x="316" y="234" width="10" height="34" rx="2" fill="#dc2626" stroke="none" stroke-width="0"/>
+  <line x1="430" y1="40" x2="430" y2="330" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="545" y="55" font-size="18" fill="#1e293b" text-anchor="middle" font-weight="700">α = 0</text>
+  <text x="545" y="78" font-size="14" fill="#64748b" text-anchor="middle" font-weight="400">celková škoda</text>
+  <rect x="480" y="105" width="130" height="62" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="545" y="135" font-size="20" fill="#1e293b" text-anchor="middle" font-weight="700">4,00</text>
+  <text x="545" y="157" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="400"></text>
+  <rect x="480" y="235" width="130" height="62" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="545" y="265" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="700">2,00</text>
+  <text x="545" y="287" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="400">odstraněn</text>
+  <text x="710" y="55" font-size="18" fill="#1e293b" text-anchor="middle" font-weight="700">α = 0,25</text>
+  <text x="710" y="78" font-size="14" fill="#64748b" text-anchor="middle" font-weight="400">mezi tím</text>
+  <rect x="645" y="105" width="130" height="62" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="710" y="135" font-size="20" fill="#1e293b" text-anchor="middle" font-weight="700">1,59</text>
+  <text x="710" y="157" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="400"></text>
+  <rect x="645" y="235" width="130" height="62" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="710" y="265" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="700">1,41</text>
+  <text x="710" y="287" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="400">odstraněn</text>
+  <text x="875" y="55" font-size="18" fill="#1e293b" text-anchor="middle" font-weight="700">α = 1</text>
+  <text x="875" y="78" font-size="14" fill="#64748b" text-anchor="middle" font-weight="400">škoda na token</text>
+  <rect x="810" y="105" width="130" height="62" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="875" y="135" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="700">0,10</text>
+  <text x="875" y="157" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="400">odstraněn</text>
+  <rect x="810" y="235" width="130" height="62" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="875" y="265" font-size="20" fill="#1e293b" text-anchor="middle" font-weight="700">0,50</text>
+  <text x="875" y="287" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="400"></text>
+  <text x="500" y="375" font-size="16" fill="#64748b" text-anchor="middle" font-weight="400">skóre = celková škoda ÷ (počet tokenů)<tspan font-size="12" dy="-7">α</tspan><tspan dy="7">, odstraní se expert s nejnižším skóre</tspan></text>
+</svg>

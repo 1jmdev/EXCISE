@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 365" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>Pokles průměrné úspěšnosti po odstranění 25 % expertů</title>
+  <rect x="0" y="0" width="1000" height="365" rx="18" fill="#f8fafc" stroke="none" stroke-width="0"/>
+  <text x="30" y="42" font-size="21" fill="#1e293b" text-anchor="start" font-weight="700">Pokles průměrné úspěšnosti po odstranění 25 % expertů</text>
+  <text x="30" y="68" font-size="16" fill="#64748b" text-anchor="start" font-weight="400">kratší je lepší, 0 % = stejné jako původní model</text>
+  <text x="245" y="113" font-size="17" fill="#1e293b" text-anchor="end" font-weight="400">REAP</text>
+  <rect x="260" y="92" width="610.5" height="28" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <text x="880.5" y="113" font-size="17" fill="#1e293b" text-anchor="start" font-weight="700">−11,1 %</text>
+  <text x="245" y="155" font-size="17" fill="#1e293b" text-anchor="end" font-weight="400">Četnost použití</text>
+  <rect x="260" y="134" width="520.85" height="28" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <text x="790.85" y="155" font-size="17" fill="#1e293b" text-anchor="start" font-weight="700">−9,47 %</text>
+  <text x="245" y="197" font-size="17" fill="#1e293b" text-anchor="end" font-weight="400">RAZOR bez náhrady</text>
+  <rect x="260" y="176" width="164.45" height="28" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <text x="434.45" y="197" font-size="17" fill="#1e293b" text-anchor="start" font-weight="700">−2,99 %</text>
+  <text x="245" y="239" font-size="17" fill="#1e293b" text-anchor="end" font-weight="400">RAZOR (naše replikace)</text>
+  <rect x="260" y="218" width="57.75" height="28" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <text x="327.75" y="239" font-size="17" fill="#1e293b" text-anchor="start" font-weight="700">−1,05 %</text>
+  <text x="245" y="281" font-size="17" fill="#1e293b" text-anchor="end" font-weight="400">EXCISE, α = 0</text>
+  <rect x="260" y="260" width="42.9" height="28" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="312.9" y="281" font-size="17" fill="#1e293b" text-anchor="start" font-weight="700">−0,78 %</text>
+  <text x="245" y="323" font-size="17" fill="#1e293b" text-anchor="end" font-weight="400">EXCISE, α = 0,25</text>
+  <rect x="260" y="302" width="13.2" height="28" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="283.2" y="323" font-size="17" fill="#1e293b" text-anchor="start" font-weight="700">−0,24 %</text>
+  <line x1="260" y1="85" x2="260" y2="345" stroke="#64748b" stroke-width="2"/>
+</svg>

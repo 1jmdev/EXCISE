@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 450" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>Když expert zmizí, nastoupí další nejlepší</title>
+  <rect x="0" y="0" width="1000" height="450" rx="18" fill="#f8fafc" stroke="none" stroke-width="0"/>
+  <text x="30" y="48" font-size="20" fill="#1e293b" text-anchor="start" font-weight="700">původní model</text>
+  <text x="330" y="78" font-size="14" fill="#64748b" text-anchor="end" font-weight="400">váha</text>
+  <rect x="30" y="92" width="110" height="26" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="85" y="111" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">Expert 17</text>
+  <rect x="155" y="97" width="120" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="155" y="97" width="110.769" height="16" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="330" y="111" font-size="15" fill="#2563eb" text-anchor="end" font-weight="700">24 %</text>
+  <text x="348" y="111" font-size="15" fill="#64748b" text-anchor="start" font-weight="400"></text>
+  <rect x="30" y="125" width="110" height="26" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="85" y="144" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">Expert 203</text>
+  <rect x="155" y="130" width="120" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="155" y="130" width="92.3077" height="16" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="330" y="144" font-size="15" fill="#2563eb" text-anchor="end" font-weight="700">20 %</text>
+  <text x="348" y="144" font-size="15" fill="#64748b" text-anchor="start" font-weight="400"></text>
+  <rect x="30" y="158" width="110" height="26" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="85" y="177" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">Expert 5</text>
+  <rect x="155" y="163" width="120" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="155" y="163" width="69.2308" height="16" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="330" y="177" font-size="15" fill="#2563eb" text-anchor="end" font-weight="700">15 %</text>
+  <text x="348" y="177" font-size="15" fill="#64748b" text-anchor="start" font-weight="400"></text>
+  <rect x="30" y="191" width="110" height="26" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="85" y="210" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">Expert 88</text>
+  <rect x="155" y="196" width="120" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="155" y="196" width="55.3846" height="16" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="330" y="210" font-size="15" fill="#2563eb" text-anchor="end" font-weight="700">12 %</text>
+  <text x="348" y="210" font-size="15" fill="#64748b" text-anchor="start" font-weight="400"></text>
+  <rect x="30" y="224" width="110" height="26" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="85" y="243" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">Expert 140</text>
+  <rect x="155" y="229" width="120" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="155" y="229" width="46.1538" height="16" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="330" y="243" font-size="15" fill="#2563eb" text-anchor="end" font-weight="700">10 %</text>
+  <text x="348" y="243" font-size="15" fill="#64748b" text-anchor="start" font-weight="400"></text>
+  <rect x="30" y="257" width="110" height="26" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="85" y="276" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">Expert 61</text>
+  <rect x="155" y="262" width="120" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="155" y="262" width="36.9231" height="16" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="330" y="276" font-size="15" fill="#2563eb" text-anchor="end" font-weight="700">8 %</text>
+  <text x="348" y="276" font-size="15" fill="#64748b" text-anchor="start" font-weight="400"></text>
+  <rect x="30" y="290" width="110" height="26" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="85" y="309" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">Expert 9</text>
+  <rect x="155" y="295" width="120" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="155" y="295" width="27.6923" height="16" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="330" y="309" font-size="15" fill="#2563eb" text-anchor="end" font-weight="700">6 %</text>
+  <text x="348" y="309" font-size="15" fill="#64748b" text-anchor="start" font-weight="400"></text>
+  <rect x="30" y="323" width="110" height="26" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="85" y="342" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">Expert 230</text>
+  <rect x="155" y="328" width="120" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="155" y="328" width="23.0769" height="16" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="330" y="342" font-size="15" fill="#2563eb" text-anchor="end" font-weight="700">5 %</text>
+  <text x="348" y="342" font-size="15" fill="#64748b" text-anchor="start" font-weight="400"></text>
+  <rect x="30" y="356" width="110" height="26" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <text x="85" y="375" font-size="15" fill="#94a3b8" text-anchor="middle" font-weight="400">Expert 74</text>
+  <rect x="155" y="361" width="120" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="155" y="361" width="18.4615" height="16" rx="4" fill="#94a3b8" stroke="none" stroke-width="0"/>
+  <text x="330" y="375" font-size="15" fill="#94a3b8" text-anchor="end" font-weight="700"></text>
+  <text x="348" y="375" font-size="15" fill="#64748b" text-anchor="start" font-weight="400">9., čeká</text>
+  <line x1="30" y1="352" x2="450" y2="352" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="520" y="48" font-size="20" fill="#1e293b" text-anchor="start" font-weight="700">po odstranění experta 88</text>
+  <text x="820" y="78" font-size="14" fill="#64748b" text-anchor="end" font-weight="400">váha</text>
+  <rect x="520" y="92" width="110" height="26" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="575" y="111" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">Expert 17</text>
+  <rect x="645" y="97" width="120" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="645" y="97" width="120" height="16" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="820" y="111" font-size="15" fill="#2563eb" text-anchor="end" font-weight="700">26 %</text>
+  <text x="838" y="111" font-size="15" fill="#059669" text-anchor="start" font-weight="700"></text>
+  <rect x="520" y="125" width="110" height="26" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="575" y="144" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">Expert 203</text>
+  <rect x="645" y="130" width="120" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="645" y="130" width="101.538" height="16" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="820" y="144" font-size="15" fill="#2563eb" text-anchor="end" font-weight="700">22 %</text>
+  <text x="838" y="144" font-size="15" fill="#059669" text-anchor="start" font-weight="700"></text>
+  <rect x="520" y="158" width="110" height="26" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="575" y="177" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">Expert 5</text>
+  <rect x="645" y="163" width="120" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="645" y="163" width="73.8462" height="16" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="820" y="177" font-size="15" fill="#2563eb" text-anchor="end" font-weight="700">16 %</text>
+  <text x="838" y="177" font-size="15" fill="#059669" text-anchor="start" font-weight="700"></text>
+  <rect x="520" y="191" width="110" height="26" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="575" y="210" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="400">Expert 88</text>
+  <rect x="645" y="196" width="120" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <text x="820" y="210" font-size="15" fill="#dc2626" text-anchor="end" font-weight="700">—</text>
+  <text x="838" y="210" font-size="15" fill="#dc2626" text-anchor="start" font-weight="700">odstraněn</text>
+  <line x1="528" y1="196" x2="622" y2="212" stroke="#dc2626" stroke-width="2.5"/>
+  <line x1="622" y1="196" x2="528" y2="212" stroke="#dc2626" stroke-width="2.5"/>
+  <rect x="520" y="224" width="110" height="26" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="575" y="243" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">Expert 140</text>
+  <rect x="645" y="229" width="120" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="645" y="229" width="50.7692" height="16" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="820" y="243" font-size="15" fill="#2563eb" text-anchor="end" font-weight="700">11 %</text>
+  <text x="838" y="243" font-size="15" fill="#059669" text-anchor="start" font-weight="700"></text>
+  <rect x="520" y="257" width="110" height="26" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="575" y="276" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">Expert 61</text>
+  <rect x="645" y="262" width="120" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="645" y="262" width="41.5385" height="16" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="820" y="276" font-size="15" fill="#2563eb" text-anchor="end" font-weight="700">9 %</text>
+  <text x="838" y="276" font-size="15" fill="#059669" text-anchor="start" font-weight="700"></text>
+  <rect x="520" y="290" width="110" height="26" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="575" y="309" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">Expert 9</text>
+  <rect x="645" y="295" width="120" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="645" y="295" width="32.3077" height="16" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="820" y="309" font-size="15" fill="#2563eb" text-anchor="end" font-weight="700">7 %</text>
+  <text x="838" y="309" font-size="15" fill="#059669" text-anchor="start" font-weight="700"></text>
+  <rect x="520" y="323" width="110" height="26" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="575" y="342" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">Expert 230</text>
+  <rect x="645" y="328" width="120" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="645" y="328" width="23.0769" height="16" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="820" y="342" font-size="15" fill="#2563eb" text-anchor="end" font-weight="700">5 %</text>
+  <text x="838" y="342" font-size="15" fill="#059669" text-anchor="start" font-weight="700"></text>
+  <rect x="520" y="356" width="110" height="26" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="575" y="375" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="700">Expert 74</text>
+  <rect x="645" y="361" width="120" height="16" rx="4" fill="#e2e8f0" stroke="none" stroke-width="0"/>
+  <rect x="645" y="361" width="18.4615" height="16" rx="4" fill="#2563eb" stroke="none" stroke-width="0"/>
+  <text x="820" y="375" font-size="15" fill="#2563eb" text-anchor="end" font-weight="700">4 %</text>
+  <text x="838" y="375" font-size="15" fill="#059669" text-anchor="start" font-weight="700">nastupuje</text>
+  <line x1="520" y1="352" x2="940" y2="352" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="462" y1="225" x2="499" y2="225" stroke="#64748b" stroke-width="3"/>
+  <path d="M 497 217 L 510 225 L 497 233 Z" fill="#64748b"/>
+  <text x="500" y="422" font-size="16" fill="#64748b" text-anchor="middle" font-weight="400">Router váhy přepočítá: váhy 8 spuštěných expertů dávají vždy dohromady 100 %.</text>
+</svg>
